@@ -6,6 +6,12 @@ Each repo keeps short caller workflows that set the triggers and permissions, th
 Nothing here touches `zeduchat` except `upstream-batch.yml` and `upstream-sync.yml`. The batch opens a PR
 there with ticket commits only, and leaves out `.github/` in every repo, so the callers never ship upstream.
 
+## Why this repo is public
+
+It holds the CI tooling from the HNG Zedu bootcamp and no Zedu application code. It stays public so the workflows can
+be read and reused. The app repos it served have been removed from this org. Their caller workflows, and the settings
+they needed, are in [`examples/`](examples/README.md).
+
 ## How it fits together
 
 - **Code is pinned.** Callers use `zedu-hng/zedu-ci/.github/workflows/<file>.yml@<commit sha>`, so a
